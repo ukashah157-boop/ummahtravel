@@ -1,114 +1,219 @@
-—🌙☰—
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UmmahTravel — Halal-Friendly Travel Guides</title>
+<meta name="description" content="UmmahTravel helps Muslim travelers discover halal-friendly destinations, prayer facilities and authentic travel experiences around the world.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['Poppins','sans-serif'],
+          body: ['Inter','sans-serif']
+        },
+        colors: {
+          brand: {
+            50: '#effaf7',
+            100: '#d7f0e9',
+            600: '#177a73',
+            700: '#136560',
+            800: '#0f4f4a',
+            900: '#0b3d3a',
+            950: '#042f2c'
+          },
+          sand: {
+            50: '#fbf7ef',
+            100: '#f5ecd8',
+            300: '#e6cd9c',
+            400: '#d9b96f',
+            500: '#c9a24d',
+            700: '#8a6a2f'
+          }
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+  h1,h2,h3,.font-display { font-family: 'Poppins', sans-serif; }
+  .gradient-hero { background: radial-gradient(circle at 20% 20%, #136560 0%, #0b3d3a 45%, #042f2c 100%); }
+  .card-hover { transition: transform .3s ease, box-shadow .3s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -12px rgba(11,61,58,0.25); }
+  .fade-in { animation: fadeIn .8s ease both; }
+  @keyframes fadeIn { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform:none; } }
+</style>
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur bg-white/80 dark:bg-slate-950/80 border-b border-slate-100 dark:border-slate-800">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+    <a href="#home" class="font-display font-bold text-xl tracking-tight text-brand-900 dark:text-sand-300">Ummah<span class="text-sand-500">Travel</span></a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#home" class="hover:text-brand-700 dark:hover:text-sand-400 transition">Home</a>
+      <a href="#destinations" class="hover:text-brand-700 dark:hover:text-sand-400 transition">Destinations</a>
+      <a href="#guide" class="hover:text-brand-700 dark:hover:text-sand-400 transition">Halal &amp; Prayer Guide</a>
+      <a href="#about" class="hover:text-brand-700 dark:hover:text-sand-400 transition">About</a>
+      <a href="#contact" class="hover:text-brand-700 dark:hover:text-sand-400 transition">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button id="theme-toggle" aria-label="Toggle dark mode" class="w-9 h-9 rounded-full grid place-items-center border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+        <span id="theme-icon">🌙</span>
+      </button>
+      <a href="#contact" class="hidden sm:inline-block bg-brand-800 hover:bg-brand-700 text-white text-sm font-semibold px-4 py-2 rounded-full transition">Plan My Trip</a>
+      <button id="menu-btn" class="md:hidden w-9 h-9 grid place-items-center" aria-label="Open menu"><span class="text-2xl">☰</span></button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden flex-col gap-1 px-6 pb-4 bg-white dark:bg-slate-950 border-b border-slate-100 dark:border-slate-800">
+    <a href="#home" class="block py-2">Home</a>
+    <a href="#destinations" class="block py-2">Destinations</a>
+    <a href="#guide" class="block py-2">Halal &amp; Prayer Guide</a>
+    <a href="#about" class="block py-2">About</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>
+</header>
+
+<section id="home" class="gradient-hero pt-40 pb-28 px-6 text-white relative overflow-hidden">
+  <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sand-400/10 blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-brand-600/20 blur-3xl"></div>
+  <div class="max-w-4xl mx-auto text-center relative fade-in">
+    <span class="inline-block bg-white/10 text-sand-300 text-xs font-semibold tracking-wide uppercase px-4 py-1.5 rounded-full mb-6">Halal-Friendly Travel, Simplified</span>
+    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">Travel the world,<br class="hidden sm:block"> without leaving your <span class="text-sand-400">deen</span> behind.</h1>
+    <p class="text-white/80 text-lg max-w-2xl mx-auto mb-10">UmmahTravel helps you find halal food, prayer spaces and family-friendly experiences in destinations across the globe — so you can explore with confidence and peace of mind.</p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#destinations" class="bg-sand-500 hover:bg-sand-400 text-brand-950 font-semibold px-7 py-3 rounded-full transition w-full sm:w-auto text-center">Explore Destinations</a>
+      <a href="#guide" class="border border-white/30 hover:bg-white/10 font-semibold px-7 py-3 rounded-full transition w-full sm:w-auto text-center">Halal &amp; Prayer Guide</a>
+    </div>
+  </div>
+</section>
+
+<section class="border-b border-slate-100 dark:border-slate-800">
+  <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-6 px-6 py-10 text-center">
+    <div><p class="font-display text-3xl font-bold text-brand-800 dark:text-sand-400">6+</p><p class="text-sm text-slate-500 dark:text-slate-400">Guided Destinations</p></div>
+    <div><p class="font-display text-3xl font-bold text-brand-800 dark:text-sand-400">100%</p><p class="text-sm text-slate-500 dark:text-slate-400">Halal-Aware Tips</p></div>
+    <div><p class="font-display text-3xl font-bold text-brand-800 dark:text-sand-400">24/7</p><p class="text-sm text-slate-500 dark:text-slate-400">Prayer-Time Friendly</p></div>
+    <div><p class="font-display text-3xl font-bold text-brand-800 dark:text-sand-400">Free</p><p class="text-sm text-slate-500 dark:text-slate-400">Always, For Everyone</p></div>
+  </div>
+</section>
+
 <section id="destinations" class="max-w-6xl mx-auto px-6 py-24">
   <div class="text-center max-w-2xl mx-auto mb-14">
     <span class="text-sand-500 font-semibold text-sm uppercase tracking-wide">Where to next</span>
     <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Popular Destinations</h2>
-    <p class="text-slate-500 dark:text-slate-400">Hand-picked destinations known for accessible halal food, mosques, and welcoming communities.</p>
+    <p class="text-slate-500 dark:text-slate-400">Hand-picked places known for accessible halal food, mosques and welcoming communities.</p>
   </div>
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🕌</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🕌</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Istanbul, Türkiye</h3>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">A city where East meets West — abundant halal cuisine, historic mosques on every corner, and warm hospitality.</p>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">A city where East meets West — abundant halal cuisine, historic mosques on every corner and famously warm hospitality.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Halal Food</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Halal Food</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Family Friendly</span>
         </div>
       </div>
-    </div>
+    </article>
 
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🏙️</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🏙️</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Dubai, UAE</h3>
         <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Modern luxury meets tradition, with prayer rooms in every mall and halal dining at every turn.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Halal Food</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Halal Food</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Luxury</span>
         </div>
       </div>
-    </div>
+    </article>
 
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🌴</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🌴</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Kuala Lumpur, Malaysia</h3>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">A halal food paradise with world-class mosques, easy transit, and a majority-Muslim, traveler-friendly culture.</p>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">A halal food paradise with world-class mosques, easy transit and a traveler-friendly Muslim-majority culture.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Budget Friendly</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Budget Friendly</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Family Friendly</span>
         </div>
       </div>
-    </div>
+    </article>
 
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🏺</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🏺</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Marrakech, Morocco</h3>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Rich history, vibrant souks, and home-style halal cooking in a country built around Islamic heritage.</p>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Rich history, vibrant souks and home-style halal cooking in a country steeped in Islamic heritage.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Culture</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Culture</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Halal Food</span>
         </div>
       </div>
-    </div>
+    </article>
 
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🌊</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🌊</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Lombok, Indonesia</h3>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Known as the "Island of a Thousand Mosques" — pristine beaches with an unmistakably Islamic character.</p>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Known as the Island of a Thousand Mosques — pristine beaches with an unmistakably Islamic character.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Beaches</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Beaches</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Nature</span>
         </div>
       </div>
-    </div>
+    </article>
 
-    <div class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
-      <div class="h-40 bg-gradient-to-br from-teal-700 to-teal-900 flex items-center justify-center text-5xl">🏝️</div>
+    <article class="card-hover bg-slate-50 dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+      <div class="h-40 bg-gradient-to-br from-brand-700 to-brand-900 flex items-center justify-center text-5xl">🏝️</div>
       <div class="p-6">
         <h3 class="font-display font-semibold text-lg mb-1">Maldives</h3>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Private-island luxury with halal-certified resorts, ideal for honeymoons and family getaways alike.</p>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Private-island calm with halal-certified resorts, ideal for honeymoons and family getaways alike.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="text-xs font-medium bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300 px-3 py-1 rounded-full">Luxury</span>
+          <span class="text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/40 dark:text-brand-100 px-3 py-1 rounded-full">Luxury</span>
           <span class="text-xs font-medium bg-sand-100 text-sand-700 dark:bg-sand-500/10 dark:text-sand-300 px-3 py-1 rounded-full">Honeymoon</span>
         </div>
       </div>
-    </div>
-
+    </article>
   </div>
 </section>
 
-<section id="guide" class="bg-teal-950 text-white px-6 py-24">
+<section id="guide" class="bg-brand-950 text-white px-6 py-24">
   <div class="max-w-6xl mx-auto">
     <div class="text-center max-w-2xl mx-auto mb-14">
       <span class="text-sand-400 font-semibold text-sm uppercase tracking-wide">Travel with peace of mind</span>
-      <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Halal & Prayer Guide</h2>
-      <p class="text-white/70">Practical tips to help you maintain your routine wherever you land.</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Halal &amp; Prayer Guide</h2>
+      <p class="text-white/70">Practical tips to help you keep your routine wherever you land.</p>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
       <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
         <p class="text-3xl mb-3">🍽️</p>
         <h3 class="font-display font-semibold mb-2">Finding Halal Food</h3>
-        <p class="text-sm text-white/60">Look for certified halal labels, ask about zabiha meat, and check community apps and reviews before you dine.</p>
+        <p class="text-sm text-white/60">Look for certified halal labels, ask about zabiha meat and check community apps and reviews before you dine.</p>
       </div>
+
       <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
         <p class="text-3xl mb-3">🕌</p>
-        <h3 class="font-display font-semibold mb-2">Mosques & Prayer Spaces</h3>
-        <p class="text-sm text-white/60">Airports, malls, and universities often have dedicated prayer rooms — we highlight them in every destination guide.</p>
+        <h3 class="font-display font-semibold mb-2">Mosques &amp; Prayer Spaces</h3>
+        <p class="text-sm text-white/60">Airports, malls and universities often have dedicated prayer rooms — we highlight them in every destination guide.</p>
       </div>
+
       <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
         <p class="text-3xl mb-3">🧭</p>
-        <h3 class="font-display font-semibold mb-2">Qibla & Prayer Times</h3>
-        <p class="text-sm text-white/60">Keep a reliable prayer-times app on hand and double-check timings against local calculation methods when you land.</p>
+        <h3 class="font-display font-semibold mb-2">Qibla &amp; Prayer Times</h3>
+        <p class="text-sm text-white/60">Keep a reliable prayer-times app on hand and check timings against the local calculation method when you land.</p>
       </div>
+
       <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
         <p class="text-3xl mb-3">🌙</p>
         <h3 class="font-display font-semibold mb-2">Traveling in Ramadan</h3>
-        <p class="text-sm text-white/60">Plan around suhoor and iftar times, know the rules on fasting while traveling, and look for community iftars nearby.</p>
+        <p class="text-sm text-white/60">Plan around suhoor and iftar, know the rulings on fasting while traveling and look for community iftars nearby.</p>
       </div>
     </div>
   </div>
@@ -116,54 +221,38 @@
 
 <section id="about" class="max-w-5xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
   <div>
-    <span class="text-sand-500 font-semibold text-sm uppercase tracking-wide">Our Story</span>
+    <span class="text-sand-500 font-semibold text-sm uppercase tracking-wide">Our story</span>
     <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-6">Built for the Ummah, by travelers who get it.</h2>
-    <p class="text-slate-500 dark:text-slate-400 mb-4">We started UmmahTravel because planning a trip shouldn't mean compromising on faith. Every guide we publish is researched with one goal: helping you travel comfortably while staying true to your values.</p>
-    <p class="text-slate-500 dark:text-slate-400">From finding your nearest halal restaurant to knowing where to pray between flights, we want to be the one resource you check before booking your next adventure.</p>
+    <p class="text-slate-500 dark:text-slate-400 mb-4">We started UmmahTravel because planning a trip should never mean compromising on your faith. Every guide is researched with one goal: helping you travel comfortably while staying true to your values.</p>
+    <p class="text-slate-500 dark:text-slate-400">From finding the nearest halal restaurant to knowing where to pray between flights, we want to be the first place you check before booking your next journey.</p>
   </div>
   <div class="grid grid-cols-2 gap-4">
-    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800">
-      <p class="text-2xl mb-1">🌍</p>
-      <p class="font-semibold mb-1">Global Guides</p>
-      <p class="text-sm text-slate-500 dark:text-slate-400">Destinations across every continent.</p>
-    </div>
-    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800">
-      <p class="text-2xl mb-1">✅</p>
-      <p class="font-semibold mb-1">Faith-First Tips</p>
-      <p class="text-sm text-slate-500 dark:text-slate-400">Practical, respectful, and accurate.</p>
-    </div>
-    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800">
-      <p class="text-2xl mb-1">👨‍👩‍👧‍👦</p>
-      <p class="font-semibold mb-1">Family Focused</p>
-      <p class="text-sm text-slate-500 dark:text-slate-400">Guides that work for every generation.</p>
-    </div>
-    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800">
-      <p class="text-2xl mb-1">💸</p>
-      <p class="font-semibold mb-1">Always Free</p>
-      <p class="text-sm text-slate-500 dark:text-slate-400">No paywalls, ever.</p>
-    </div>
+    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800"><p class="text-2xl mb-1">🌍</p><p class="font-semibold mb-1">Global Guides</p><p class="text-sm text-slate-500 dark:text-slate-400">Destinations on every continent.</p></div>
+    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800"><p class="text-2xl mb-1">✅</p><p class="font-semibold mb-1">Faith-First Tips</p><p class="text-sm text-slate-500 dark:text-slate-400">Practical, respectful, accurate.</p></div>
+    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800"><p class="text-2xl mb-1">👨‍👩‍👧‍👦</p><p class="font-semibold mb-1">Family Focused</p><p class="text-sm text-slate-500 dark:text-slate-400">Guides that work for every age.</p></div>
+    <div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 border border-slate-100 dark:border-slate-800"><p class="text-2xl mb-1">💸</p><p class="font-semibold mb-1">Always Free</p><p class="text-sm text-slate-500 dark:text-slate-400">No paywalls, ever.</p></div>
   </div>
 </section>
 
 <section id="contact" class="bg-sand-50 dark:bg-slate-900 px-6 py-24">
   <div class="max-w-3xl mx-auto text-center mb-10">
     <span class="text-sand-500 font-semibold text-sm uppercase tracking-wide">Get in touch</span>
-    <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Questions, tips, or partnership ideas?</h2>
-    <p class="text-slate-500 dark:text-slate-400">Send us a message and we will get back to you soon.</p>
+    <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Questions, tips or partnership ideas?</h2>
+    <p class="text-slate-500 dark:text-slate-400">Send a message and we will get back to you soon.</p>
   </div>
   <form id="contact-form" class="max-w-xl mx-auto grid gap-4 bg-white dark:bg-slate-950 p-8 rounded-2xl border border-slate-100 dark:border-slate-800">
-    <input required name="name" placeholder="Your name" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-teal-700" />
-    <input required type="email" name="email" placeholder="Your email" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-teal-700" />
-    <textarea required name="message" rows="4" placeholder="Your message" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-teal-700"></textarea>
-    <button type="submit" class="bg-teal-800 hover:bg-teal-700 text-white font-semibold py-3 rounded-lg transition">Send Message</button>
-    <p id="form-note" class="text-xs text-slate-400 text-center hidden">Opening your email app…</p>
+    <input required name="name" placeholder="Your name" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-brand-700">
+    <input required type="email" name="email" placeholder="Your email" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-brand-700">
+    <textarea required name="message" rows="4" placeholder="Your message" class="px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-brand-700"></textarea>
+    <button type="submit" class="bg-brand-800 hover:bg-brand-700 text-white font-semibold py-3 rounded-lg transition">Send Message</button>
+    <p id="form-note" class="text-xs text-slate-400 text-center hidden">Opening your email app...</p>
   </form>
 </section>
 
-<footer class="bg-teal-950 text-white/70 px-6 py-10">
+<footer class="bg-brand-950 text-white/70 px-6 py-10">
   <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
     <p class="font-display font-bold text-white">Ummah<span class="text-sand-400">Travel</span></p>
-    <p class="text-sm">© 2026 UmmahTravel. All rights reserved.</p>
+    <p class="text-sm">&copy; 2026 UmmahTravel. All rights reserved.</p>
     <div class="flex gap-4 text-sm">
       <a href="#home" class="hover:text-white">Home</a>
       <a href="#destinations" class="hover:text-white">Destinations</a>
@@ -173,37 +262,35 @@
 </footer>
 
 <script>
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
+  var menuBtn = document.getElementById('menu-btn');
+  var mobileMenu = document.getElementById('mobile-menu');
   menuBtn.addEventListener('click', function () {
     mobileMenu.classList.toggle('hidden');
     mobileMenu.classList.toggle('flex');
   });
 
-  const themeToggle = document.getElementById('theme-toggle');
-  const themeIcon = document.getElementById('theme-icon');
-  const root = document.documentElement;
+  var themeToggle = document.getElementById('theme-toggle');
+  var themeIcon = document.getElementById('theme-icon');
+  var root = document.documentElement;
   function setTheme(dark) {
     root.classList.toggle('dark', dark);
-    themeIcon.textContent = dark ? '\u2600\uFE0F' : '\uD83C\uDF19';
+    themeIcon.textContent = dark ? '☀️' : '🌙';
     localStorage.setItem('theme', dark ? 'dark' : 'light');
   }
-  const saved = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  setTheme(saved ? saved === 'dark' : prefersDark);
+  var saved = localStorage.getItem('theme');
+  setTheme(saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
   themeToggle.addEventListener('click', function () {
     setTheme(!root.classList.contains('dark'));
   });
 
-  const form = document.getElementById('contact-form');
-  const note = document.getElementById('form-note');
+  var form = document.getElementById('contact-form');
+  var note = document.getElementById('form-note');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    const name = encodeURIComponent(form.name.value);
-    const email = encodeURIComponent(form.email.value);
-    const message = encodeURIComponent(form.message.value);
     note.classList.remove('hidden');
-    window.location.href = 'mailto:hello@ummahtravel.com?subject=Message from ' + name + '&body=' + message + '%0A%0AReply to: ' + email;
+    var subject = encodeURIComponent('Message from ' + form.name.value);
+    var body = encodeURIComponent(form.message.value + '\n\nReply to: ' + form.email.value);
+    window.location.href = 'mailto:hello@ummahtravel.com?subject=' + subject + '&body=' + body;
   });
 </script>
 </body>
